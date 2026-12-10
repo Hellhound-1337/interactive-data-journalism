@@ -1,0 +1,42 @@
+{
+  "austin": {
+    "label": "Austin-Round Rock-San Marcos, TX MSA",
+    "series": "LAUMT481242000000003",
+    "url": "https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm",
+    "table_id": "ro6laus-aus-uer4",
+    "access_date_utc": "2026-12-08",
+    "source_sha256": "7d7024d29aecc52268ab851f4670884a0d09912e3c60ac9bf6ccf435d1a99970",
+    "source_bytes": 168489,
+    "rates_pct": {
+      "2026-01": "3.7",
+      "2026-02": "3.7",
+      "2026-03": "3.4",
+      "2026-04": "3.4",
+      "2026-05": "3.5",
+      "2026-06": "4.1",
+      "2026-07": "4.0",
+      "2026-08": "3.9",
+      "2026-09": "3.7"
+    }
+  },
+  "houston": {
+    "label": "Houston-Pasadena-The Woodlands, TX MSA",
+    "series": "LAUMT482642000000003",
+    "url": "https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_houston_table.htm",
+    "table_id": "ro6laus-hou-uer4",
+    "access_date_utc": "2026-12-08",
+    "source_sha256": "5dbccfbe6a69a25d7c7e67b3994f27530683cc745793ae1f6b02903894364af4",
+    "source_bytes": 202202,
+    "rates_pct": {
+      "2026-01": "4.9",
+      "2026-02": "4.7",
+      "2026-03": "4.4",
+      "2026-04": "4.3",
+      "2026-05": "4.6",
+      "2026-06": "5.2",
+      "2026-07": "5.1",
+      "2026-08": "5.0",
+      "2026-09": "4.6"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On-time trips fell. Both corridors improved.</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(1rem,5vw,4rem);max-width:66rem;font:1.1rem/1.6 system-ui;color:#16233a;background:#fbfcff}h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.05;max-width:18ch}h2{line-height:1.25}.tag{padding:.2rem .5rem;background:#f2e5bc;color:#473605;font-weight:bold}label{display:block;font-weight:bold}select{font:inherit;color:inherit;max-width:100%;min-height:44px;background:white;border:1px solid #334368}.controls{display:flex;flex-wrap:wrap;gap:1rem}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{border-bottom:1px solid #67788d;padding:.4rem}.track{width:min(7rem,100%);display:block;background:#dde5ee;border:1px solid #506485}.bar{height:.55rem;display:block;background:#006655}caption{text-align:left;font-weight:bold}a:focus-visible,select:focus-visible,.scroll:focus-visible{outline:3px solid #9b3108;outline-offset:3px}
+</style>
+<main id="main"><article>
+<p><span class="tag">Fictional data demonstration</span></p><h1>On-time trips fell. Both corridors improved.</h1>
+<p>January's synthetic network ran most trips on the more punctual Hub corridor. By February, most trips ran on Ridge. The network’s average fell even though each corridor got better.</p>
+<h2>Change the denominator</h2>
+<p>Switch from the share of all trips to an equal-weight corridor average to see what happens when neither corridor dominates the comparison.</p>
+<div class="controls"><div><label for="corridor">Corridor</label><select id="corridor"><option value="All">All corridors</option><option>Hub</option><option>Ridge</option></select></div>
+<div><label for="metric">Comparison</label><select id="metric"><option value="rate">Share of all trips</option><option value="balanced">Equal-weight average</option></select></div></div>
+<p id="summary" role="status" aria-live="polite"></p>
+<div class="scroll" role="region" tabindex="0" aria-label="Scrollable comparison table"><table><caption>Trip counts, selected comparison and illustrative ranges</caption><thead><tr><th scope="col">Month</th><th scope="col">On time</th><th scope="col">Scheduled</th><th scope="col">Selected rate</th><th scope="col">Illustrative 95% range</th></tr></thead><tbody id="results"></tbody></table></div>
+<p id="method-note"></p>
+<noscript><p>With scripting off: trip-weighted 960/1,100 in January (87.27%) and 745/1,100 in February (67.73%). Equal-weight corridor averages were 75% and 80% respectively.</p></noscript>
+<h2>Sources and method</h2>
+<p>All four aggregate rows are invented; no operator, rider, or real corridor is represented. On-time counts are inputs with no inferred timetable or definition. The weighted comparison divides summed on-time counts by summed scheduled counts; the equal-weight comparison averages each corridor's own rate. The displayed percentage-point difference is computed before rounding. These observations do not establish why the mix changed.</p>
+<p>The private source package includes CSV, the Python build, a plain Markdown source notebook, and offline tests. No network is needed to use this generated article.</p>
+</article></main>
+<script>window.M06_DATA=/* DATA */;</script><script>
+/* APP */
+</script></html>

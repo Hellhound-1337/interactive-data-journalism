@@ -1,0 +1,14 @@
+{
+  "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+  "method": "documented read-only POST",
+  "series": [
+    "LNS14000000"
+  ],
+  "retrieved_utc": "2026-12-09T02:44:24.570183+00:00",
+  "first_year": 2025,
+  "last_year": 2026,
+  "source_sha256": "2625b142a4e908632d7dbf78068b0e2ee4b67dd44c55ec1f0d68f50423f7d4d1",
+  "observations_sha256": "dfaf73fe40b2d5e1e66b8e6b90d5622876d69114b51cea13c4dd33279e85429e",
+  "publication_time": "unavailable; retrieval is not original publication",
+  "rights": "U.S. BLS data, cite BLS; https://www.bls.gov/opub/copyright-information.htm"
+}

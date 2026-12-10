@@ -1,0 +1,70 @@
+{
+  "data": [
+    {
+      "period": "2026-01",
+      "austin_pct": "3.7",
+      "houston_pct": "4.9",
+      "houston_minus_austin_pp": "+1.2"
+    },
+    {
+      "period": "2026-02",
+      "austin_pct": "3.7",
+      "houston_pct": "4.7",
+      "houston_minus_austin_pp": "+1.0"
+    },
+    {
+      "period": "2026-03",
+      "austin_pct": "3.4",
+      "houston_pct": "4.4",
+      "houston_minus_austin_pp": "+1.0"
+    },
+    {
+      "period": "2026-04",
+      "austin_pct": "3.4",
+      "houston_pct": "4.3",
+      "houston_minus_austin_pp": "+0.9"
+    },
+    {
+      "period": "2026-05",
+      "austin_pct": "3.5",
+      "houston_pct": "4.6",
+      "houston_minus_austin_pp": "+1.1"
+    },
+    {
+      "period": "2026-06",
+      "austin_pct": "4.1",
+      "houston_pct": "5.2",
+      "houston_minus_austin_pp": "+1.1"
+    },
+    {
+      "period": "2026-07",
+      "austin_pct": "4.0",
+      "houston_pct": "5.1",
+      "houston_minus_austin_pp": "+1.1"
+    },
+    {
+      "period": "2026-08",
+      "austin_pct": "3.9",
+      "houston_pct": "5.0",
+      "houston_minus_austin_pp": "+1.1"
+    },
+    {
+      "period": "2026-09",
+      "austin_pct": "3.7",
+      "houston_pct": "4.6",
+      "houston_minus_austin_pp": "+0.9"
+    }
+  ],
+  "september_archived_release_count_check": {
+    "austin": {
+      "unemployed": 57472,
+      "civilian_labor_force": 1573403,
+      "pct_rounded": "3.7"
+    },
+    "houston": {
+      "unemployed": 180137,
+      "civilian_labor_force": 3927670,
+      "pct_rounded": "4.6"
+    }
+  }
+}

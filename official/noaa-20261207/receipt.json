@@ -1,0 +1,27 @@
+{
+  "schema": "noaa-nclimdiv-state-average-temperature-v1",
+  "source": "NOAA NCEI nClimDiv",
+  "source_url": "https://www.ncei.noaa.gov/monitoring-content/data/us/climdiv/monthly/current/climdiv-tmpcst-v1.0.0-20261207",
+  "edition_slug": "20261207",
+  "edition_date": "2026-12-07",
+  "retrieved_utc": "2026-12-08T22:02:06.208711+00:00",
+  "first_year": 2021,
+  "last_year": 2025,
+  "geographies": [
+    "texas",
+    "oklahoma",
+    "colorado"
+  ],
+  "series": [
+    "CLIMDIV-041-TAVG",
+    "CLIMDIV-034-TAVG",
+    "CLIMDIV-005-TAVG"
+  ],
+  "source_sha256": "62b2209aefdc21b555bb40f4e51ae27147432099b330fb3493fe378f13d37ed5",
+  "observations_sha256": "2fd890d5583d6d9e6221d04ddfb4ba8b8e4e64b0d98e3336abc770ca900e5481",
+  "units": "degrees Fahrenheit",
+  "measure": "Statewide monthly mean temperature",
+  "period_note": "Month of statewide area average, not original publication date.",
+  "dataset_catalog": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc%3AC00005",
+  "acquisition": "original HTTPS response"
+}
