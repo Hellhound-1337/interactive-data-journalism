@@ -10,9 +10,7 @@ Build an evidence-linked story using units, dates, coverage and denominators bef
 
 **Reproduce.** With Python 3.12 and a browser, run `python3.12 -B studio.py --port 0` from the repository root. Open `/sources` at the printed address, use the bundled BLS edition, select October through December and compare the graph, rows and exports. Optionally compare the separate NOAA example. Stop with Ctrl+C. No refresh, credentials, publisher permissions or raw acquisition archive is required for the local preview.
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d18098149aaaec7738f7bf21e)
 
