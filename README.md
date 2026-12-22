@@ -1,6 +1,6 @@
 # Interactive Data Journalism
 
-Build an evidence-linked story using units, dates, coverage and denominators before turning a comparison into a headline.
+A defensible headline starts with a defensible comparison. Build an evidence-linked story that retains the original units, dates, coverage and denominators.
 
 ## An editorial release gate for real numeric sources
 
@@ -12,10 +12,10 @@ Build an evidence-linked story using units, dates, coverage and denominators bef
 
 ## Case study
 
-[Professional case study](https://app.notion.com/p/43298b9d18098149aaaec7738f7bf21e)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
 
 Included references: [DATA_SOURCES.md](DATA_SOURCES.md), [SOURCE-NOTEBOOK.md](SOURCE-NOTEBOOK.md).
